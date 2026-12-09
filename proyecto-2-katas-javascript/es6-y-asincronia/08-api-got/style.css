@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; text-align: center; margin: 40px; }
+select { padding: 8px 12px; font-size: 1rem; }
+.character-image { margin-top: 24px; max-height: 420px; border-radius: 8px; }
+.character-image:not([src]) { display: none; }
